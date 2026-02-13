@@ -2,7 +2,7 @@ let numsecret = Math.floor(Math.random() * 100) + 1;
 let num = 0;
 
 while (num !== numsecret) {
-    num = Number(prompt("Guess the number (1 to 100):"));
+    num = Number(prompt("Guess the number in the range of 1 to 100:"));
 
     let difference = Math.abs(num - numsecret);
 
