@@ -1,4 +1,4 @@
-let numsecret = Math.floor(Math.random() * 100) + 1;
+let numsecret = Math.floor(Math.random() * 10) + 1;
 let num = 0;
 
 while (num !== numsecret) {
