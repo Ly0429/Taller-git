@@ -8,7 +8,7 @@ while (num !== numsecret) {
 
     if (num === numsecret) {
         alert("This is the secret number");
-    } else if (difference <= 10) {
+    } else if (difference <= 9) {
         alert("Hot");
     } else {
         alert("Cold");
