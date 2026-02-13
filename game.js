@@ -7,7 +7,7 @@ while (num !== numsecret) {
     let difference = Math.abs(num - numsecret);
 
     if (num === numsecret) {
-        alert("Correct, you guessed the number");
+        alert("This is the secret number");
     } else if (difference <= 10) {
         alert("Hot");
     } else {
